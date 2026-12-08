@@ -1,3 +1,5 @@
+> This repository is archived and no longer maintained. GeoFence now lives at https://github.com/geoserver/geofence
+
 GeoFence
 ==================================================
 
